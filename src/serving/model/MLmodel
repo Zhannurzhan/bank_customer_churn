@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/szhan/bank_churn_project/mlruns/2/models/m-0e414511860548dca897f41648096628/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.14.0
+model_id: m-0e414511860548dca897f41648096628
+model_size_bytes: 1476978
+model_uuid: m-0e414511860548dca897f41648096628
+prompts: null
+run_id: 11902060d22d4033b1815dc0780ab33f
+utc_time_created: '2026-07-13 13:50:29.886285'
