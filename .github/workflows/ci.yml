@@ -40,4 +40,4 @@ jobs:
           context: .
           file: ./dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/bank-churn-app:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/bank_churn_app:latest
