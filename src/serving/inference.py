@@ -12,13 +12,6 @@ MODEL_DIR_CANDIDATES = [
     Path("/app/model"),
     PROJECT_ROOT / "src" / "serving" / "model",
     PROJECT_ROOT
-    / "notebooks"
-    / "mlruns"
-    / "1"
-    / "models"
-    / "m-3b58f68a0f1246ca83e3389641479663"
-    / "artifacts",
-    PROJECT_ROOT
     / "mlruns"
     / "2"
     / "models"
